@@ -18,7 +18,14 @@ PRODUCTS_CSV = BASE_DIR / "data" / "products_clean.csv"
 EMAILS_CSV = BASE_DIR / "data" / "emails_clean.csv"
 
 # ---- AI models -----------------------------------------------------------
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
+if not GEMINI_API_KEY:
+    try:
+        import streamlit as st
+        GEMINI_API_KEY = str(st.secrets["GEMINI_API_KEY"]).strip()
+    except Exception:
+        pass
+
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")   # change here if Google renames it
 EMBED_MODEL = "all-MiniLM-L6-v2"
 
