@@ -26,7 +26,7 @@ if not GEMINI_API_KEY:
     except Exception:
         pass
 
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")   # change here if Google renames it
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")   # change here if Google renames it
 EMBED_MODEL = "all-MiniLM-L6-v2"
 
 # ---- Product search ------------------------------------------------------
