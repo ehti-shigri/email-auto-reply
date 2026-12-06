@@ -30,10 +30,3 @@ MIN_MATCH_SCORE = 0.35
 
 # ---- Store settings ------------------------------------------------------
 STORE_NAME = os.getenv("STORE_NAME", "our outdoor gear store")
-
-# ---- Related products (used for "what do you recommend?" emails) --------
-RELATED_COUNT = 3            # how many extra products we show the AI
-RELATED_MIN_SCORE = 0.25     # ignore suggestions that are not similar enough
-
-# ---- Stock warnings ------------------------------------------------------
-LOW_STOCK_LIMIT = 3
